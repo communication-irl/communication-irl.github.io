@@ -216,6 +216,16 @@ a:hover { color: var(--color-accent-dark); text-decoration: underline; }
 .speaker-photo { width: 160px; height: 160px; }
 .organizer-photo { width: 130px; height: 130px; }
 
+/* Initials stand in until a speaker's photo is available */
+.speaker-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  font-size: 2.6rem;
+  color: var(--color-text-muted);
+}
+
 .speaker-name,
 .organizer-info h4 { font-size: 1.05rem; font-weight: 400; color: var(--color-text); }
 .speaker-card:hover .speaker-name { color: var(--color-accent); }

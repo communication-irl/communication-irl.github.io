@@ -24,6 +24,12 @@
     });
   }
 
+  /* ---- Contact link: the mailto is assembled here so the address never
+          sits in the markup as a ready-made link for scrapers ---- */
+  document.querySelectorAll('a.contact-link').forEach(function (a) {
+    a.href = 'mailto:' + a.dataset.user + '@' + a.dataset.domain;
+  });
+
   /* ---- Navbar shadow + active link while scrolling ---- */
   var sections = Array.prototype.map.call(links, function (link) {
     return document.querySelector(link.getAttribute('href'));
